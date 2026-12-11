@@ -1,0 +1,20 @@
+{
+  "name": "peasant",
+  "package": "peasant",
+  "version": "1.0.0",
+  "title": "مكتبة peasant للغة APL",
+  "description": "مكتبة peasant للغة APL. كلمات عربية للغة APL تلف حزمة peasant.",
+  "entry": "peasant_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "peasant"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "peasant"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-peasant"
+}
